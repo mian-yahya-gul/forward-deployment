@@ -178,6 +178,7 @@ export function articleSchema(input: {
   description: string;
   path: string;
   datePublished: string;
+  dateModified?: string;
   section?: string;
   wordCount?: number;
 }) {
@@ -189,7 +190,7 @@ export function articleSchema(input: {
     url: absoluteUrl(input.path),
     mainEntityOfPage: absoluteUrl(input.path),
     datePublished: input.datePublished,
-    dateModified: input.datePublished,
+    dateModified: input.dateModified ?? input.datePublished,
     inLanguage: "en-US",
     ...(input.section ? { articleSection: input.section } : {}),
     ...(input.wordCount ? { wordCount: input.wordCount } : {}),

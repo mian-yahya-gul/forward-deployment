@@ -76,6 +76,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
           description: article.summary,
           path: `/insights/${article.slug}`,
           datePublished: article.publishedDate,
+          dateModified: article.updatedDate,
           section: article.category,
           wordCount: article.body.reduce((count, block) => count + block.text.split(/\s+/).length, 0),
         })}
@@ -103,6 +104,14 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
           </a>
           <span aria-hidden>·</span>
           <time dateTime={article.publishedDate}>{formatDate(article.publishedDate)}</time>
+          {article.updatedDate ? (
+            <>
+              <span aria-hidden>·</span>
+              <span>
+                Updated <time dateTime={article.updatedDate}>{formatDate(article.updatedDate)}</time>
+              </span>
+            </>
+          ) : null}
           <span aria-hidden>·</span>
           <span>{article.readingTime}</span>
         </div>
