@@ -10,7 +10,7 @@ export const siteUrl = "https://www.deosailabs.com";
  * sitemap. Bump it when you publish content changes. Using the build time instead would mark
  * every page as "modified today" on every deploy, which makes search engines ignore lastmod.
  */
-export const contentLastUpdated = "2026-11-02";
+export const contentLastUpdated = "2026-12-04";
 
 export const site = {
   name: "DeosAI Labs",
@@ -50,5 +50,5 @@ export const siteRegions = {
   base: { locality: "Islamabad", countryCode: "PK", country: "Pakistan" },
   /** ISO 3166-1 alpha-2 codes of the countries named as served markets. */
   marketCodes: ["US", "GB", "AE", "SA", "PK", "QA", "KW", "BH", "OM", "JO", "EG", "MA"],
-  summary: "the United States, the United Kingdom, the Middle East & North Africa (MENA) and Pakistan",
+  summary: "the United States, the United Kingdom, the Middle East & North Africa (MENA), including the UAE and Saudi Arabia, and Pakistan",
 } as const;
