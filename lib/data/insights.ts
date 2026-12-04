@@ -13,6 +13,8 @@ export interface Article {
   readingTime: string;
   author: string;
   publishedDate: string;
+  /** Set when the article was materially revised after publication. */
+  updatedDate?: string;
   href: string;
   featured: boolean;
   body: ArticleBlock[];
@@ -249,13 +251,14 @@ export const articles: Article[] = [
     title: "How to choose an AI implementation partner",
     summary:
       "Six questions that separate a partner who will put AI into your daily operations from one who will hand you a report, plus the red flags worth walking away from.",
-    readingTime: "3 min read",
+    readingTime: "5 min read",
     author: AUTHOR,
     publishedDate: "2026-10-29",
+    updatedDate: "2026-12-05",
     href: "/insights/how-to-choose-an-ai-implementation-partner",
     featured: false,
     relatedServiceSlugs: ["ai-strategy-discovery", "intelligent-business-workflows"],
-    relatedIndustrySlugs: [],
+    relatedIndustrySlugs: ["retail-ecommerce", "manufacturing"],
     body: [
       {"type": "heading", "text": "Start with what you are actually buying"},
       {"type": "paragraph", "text": "Before comparing firms, decide what you want at the end. Some organizations want a strategy and a roadmap. Others want a working system running inside a real workflow, with people using it every day. Those are different purchases, and many disappointing AI engagements happen when a buyer wanted the second and paid for the first."},
@@ -267,6 +270,14 @@ export const articles: Article[] = [
       {"type": "paragraph", "text": "4. Who owns what? Clarify ownership of the system, the data, the prompts and configuration, and any code. Ask what it would take to move to another provider or bring the work in-house."},
       {"type": "paragraph", "text": "5. What happens after launch? AI systems change as data, policies and usage change. Ask who monitors quality, how problems are reported, and how improvement is priced. A project that ends at launch can quietly decay."},
       {"type": "paragraph", "text": "6. How is our data handled? Ask where data is stored and processed, which third-party services touch it, who can access it, and how it is logged. Ask for the answers in writing, and have your security or legal team review them."},
+      {"type": "heading", "text": "A simple way to compare candidates"},
+      {"type": "paragraph", "text": "Score each candidate from 1 to 5 on six points, matching the questions above: works inside your workflows, keeps people in control, agrees measures up front, is clear about ownership, supports the system after launch, and explains data handling in writing. Use the same people to score every candidate, and write one sentence of evidence beside each score. A high total should not outweigh a failure on something you cannot accept, such as unclear data handling."},
+      {"type": "heading", "text": "What to ask in retail"},
+      {"type": "paragraph", "text": "Ask the candidate to walk through one real process, such as returns, stock mismatches or customer service queries. How will it connect to your point-of-sale, e-commerce and inventory systems? What happens during peak periods? Who approves a refund or a stock change that the system suggests?"},
+      {"type": "heading", "text": "What to ask in manufacturing"},
+      {"type": "paragraph", "text": "Ask how the candidate will work with machine, quality and planning data that sits in different systems. What happens when data is missing or late? Which decisions stay with a supervisor or quality lead? How will the work be tested without disrupting production?"},
+      {"type": "heading", "text": "What to ask for analytics and data teams"},
+      {"type": "paragraph", "text": "For AI-assisted workflows that touch reporting or analysis, ask how outputs are checked against source data, how definitions of key measures are kept consistent, what is logged, and how a person can trace an answer back to where it came from."},
       {"type": "heading", "text": "Red flags"},
       {"type": "paragraph", "text": "Promises of specific savings before anyone has seen your workflow. A tool-first pitch where the product is decided before the problem is understood. Pricing that is an open-ended hourly meter with no cap or scope. No mention of review, testing or evaluation. And no way to see evidence: ask for references, or at least a detailed example of a comparable workflow and how it was measured."},
       {"type": "heading", "text": "A reasonable way to start"},

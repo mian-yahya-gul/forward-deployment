@@ -92,7 +92,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const articleEntries: MetadataRoute.Sitemap = articles.map((article) => ({
     url: `${siteUrl}/insights/${article.slug}`,
-    lastModified: new Date(article.publishedDate),
+    lastModified: new Date(article.updatedDate ?? article.publishedDate),
   }));
 
   const workflowEntries: MetadataRoute.Sitemap = getPublicWorkflows().map((workflow) => ({
