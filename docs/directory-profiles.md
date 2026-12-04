@@ -8,7 +8,7 @@ Use the same wording on all three.
 - **Location:** Islamabad, Pakistan
 - **Tagline:** AI Engineering, Business Automation & Forward Deployment
 - **Founder:** Mian Yahya, CEO & Forward Deployed Engineer
-- **LinkedIn:** https://www.linkedin.com/company/deosai-lab/
+- **LinkedIn:** https://www.linkedin.com/company/deosailabs/
 - **YouTube:** https://www.youtube.com/@deosailabs
 
 **Short description**

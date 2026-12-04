@@ -28,7 +28,7 @@ export const companyStory = {
   title: "Why DeosAI Labs exists",
   paragraphs: [
     "Powerful AI models are now widely available, but access alone rarely changes how an organization operates. The hard part — understanding real workflows, earning trust with the people who do the work, and integrating new capability without disrupting what already works — gets skipped in most AI initiatives.",
-    "DeosAI Labs was founded to focus specifically on that hard part. We call ourselves an AI Forward Deployment company because our work happens inside our clients' operations, not in a lab removed from them. Every engagement starts with understanding the business first.",
+    "DeosAI Labs was founded to focus specifically on that hard part. We call ourselves an AI Forward Deployment company because we aim to work inside our clients' operations, not in a lab removed from them. Every engagement starts with understanding the business first.",
   ],
 };
 

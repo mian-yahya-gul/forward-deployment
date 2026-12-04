@@ -54,7 +54,7 @@ export function GET() {
     "## Company",
     link("What is AI forward deployment?", "/what-is-ai-forward-deployment", "The definition, approach and how it differs from consulting"),
     link("About", "/about"),
-    link("Our work (real implementations, technical demonstrations and conceptual prototypes)", "/case-studies"),
+    link("Our work (technical demonstrations and conceptual prototypes)", "/case-studies"),
     link("Agency white-label partnerships", "/partners"),
     link("Privacy policy", "/privacy"),
     link("Contact and booking", "/contact"),

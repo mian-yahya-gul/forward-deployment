@@ -72,7 +72,7 @@ export const footerCompanyColumn: FooterLink[] = [
 ];
 
 export const footerSocial: { label: string; href: string }[] = [
-  { label: "LinkedIn", href: "https://www.linkedin.com/company/deosai-lab/" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/company/deosailabs/" },
   { label: "YouTube", href: "https://www.youtube.com/@deosailabs" },
 ];
 

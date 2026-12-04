@@ -108,9 +108,9 @@ export const categoryMeta: Record<StoryCategory, CategoryMeta> = {
 
 export const storiesIntro = {
   eyebrow: "Our Work",
-  headline: "Real builds, clearly labelled.",
+  headline: "Our approach, clearly labelled.",
   description:
-    "A selection of our work, organised by what it actually is: real implementations, technical demonstrations and conceptual prototypes. We label each one so you always know what you are looking at.",
+    "A selection of our work, organised by what it actually is: technical demonstrations and conceptual prototypes. We label each one so you always know what you are looking at.",
   cta: { label: "Explore Our Work", href: "/case-studies" },
 };
 
@@ -118,7 +118,7 @@ export const storiesLandingHero = {
   eyebrow: "Portfolio",
   title: "Our work, clearly labelled.",
   description:
-    "Real implementations, technical demonstrations and conceptual prototypes, each marked for what it is. We do not present demonstrations as client deployments, and we publish no result we cannot stand behind.",
+    "Technical demonstrations and conceptual prototypes, each marked for what it is. We do not present demonstrations as client deployments, and we publish no result we cannot stand behind.",
   primaryCta: { label: "Book a Discovery Call", href: "/contact" },
   secondaryCta: { label: "View Packages", href: "/services#packages" },
 };
