@@ -12,6 +12,13 @@ export const siteUrl = "https://www.deosailabs.com";
  */
 export const contentLastUpdated = "2026-12-04";
 
+/** The founder, as credited on articles and in structured data. */
+export const founder = {
+  name: "Mian Yahya",
+  jobTitle: "CEO & Forward Deployed Engineer",
+  profileUrl: "https://www.linkedin.com/in/mian-yahya-gul/",
+} as const;
+
 export const site = {
   name: "DeosAI Labs",
   tagline: "AI Engineering, Business Automation & Forward Deployment",

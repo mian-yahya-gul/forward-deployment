@@ -13,7 +13,7 @@ import { footerContact, footerSocial } from "@/lib/data/footer";
 import { leadership } from "@/lib/data/about";
 import { offers } from "@/lib/data/offers";
 import { services } from "@/lib/data/services";
-import { siteRegions, siteUrl } from "@/lib/data/site";
+import { founder, siteRegions, siteUrl } from "@/lib/data/site";
 import { ORGANIZATION_ID, areaServedSchema } from "@/lib/seo";
 import "./globals.css";
 
@@ -105,6 +105,7 @@ const structuredData = [
       "@type": "Person",
       name: leadership.person.name,
       jobTitle: leadership.person.title,
+      sameAs: [founder.profileUrl],
     },
     hasOfferCatalog: {
       "@type": "OfferCatalog",

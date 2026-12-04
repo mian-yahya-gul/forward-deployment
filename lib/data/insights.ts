@@ -37,8 +37,8 @@ export const insightsLandingHero = {
   secondaryCta: { label: "Explore Our Services", href: "/services" },
 };
 
-/** All authored by the team collectively — no individual bylines exist yet, so we don't invent named authors. */
-const AUTHOR = "DeosAI Labs Team";
+/** Founder byline. Keep in step with the Person in the structured data (lib/seo.ts). */
+const AUTHOR = "Mian Yahya";
 
 export const articles: Article[] = [
   {
