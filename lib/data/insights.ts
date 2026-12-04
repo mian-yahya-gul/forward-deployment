@@ -24,17 +24,17 @@ export interface Article {
 
 export const insightsIntro = {
   eyebrow: "Insights",
-  headline: "Insights from the field, not the hype cycle.",
+  headline: "Practical insights, not the hype cycle.",
   description:
-    "We write about what we're actually seeing while deploying AI inside real organizations — practical, technical, and honest.",
+    "Practical, technical and honest writing about putting AI into real workflows.",
   cta: { label: "Explore Knowledge Center", href: "/insights" },
 };
 
 export const insightsLandingHero = {
   eyebrow: "Insights",
-  title: "What we're actually seeing in the field.",
+  title: "Notes on making AI work in practice.",
   description:
-    "Short, practical notes from real engagements — not the hype cycle. We write about what worked, what didn't, and why.",
+    "Short, practical notes on putting AI into everyday work — not the hype cycle.",
   primaryCta: { label: "Book a Discovery Call", href: "/contact" },
   secondaryCta: { label: "Explore Our Services", href: "/services" },
 };
