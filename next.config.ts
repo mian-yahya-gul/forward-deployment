@@ -78,8 +78,12 @@ const nextConfig: NextConfig = {
         destination: "/case-studies/technical-demonstration-manual-review",
         permanent: true,
       },
-      { source: "/book", destination: "/book/preface", permanent: false },
-      { source: "/book/", destination: "/book/preface", permanent: false },
+      { source: "/book", destination: "/book/preface", permanent: true },
+      { source: "/book/", destination: "/book/preface", permanent: true },
+      // Leftovers of the static export that should not be reachable as separate pages.
+      { source: "/book/index.html", destination: "/book/preface", permanent: true },
+      { source: "/book/404.html", destination: "/book/preface", permanent: true },
+      { source: "/book/sitemap.xml", destination: "/sitemap.xml", permanent: true },
     ];
   },
   async rewrites() {

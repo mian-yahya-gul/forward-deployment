@@ -24,7 +24,7 @@ import {
   values,
 } from "@/lib/data/about";
 import { markets } from "@/lib/data/markets";
-import { site, siteRegions } from "@/lib/data/site";
+import { founder, site, siteRegions } from "@/lib/data/site";
 import { cn, glowCardClass } from "@/lib/utils";
 
 export const metadata: Metadata = buildMetadata({
@@ -50,6 +50,7 @@ export default function AboutPage() {
             "@type": "Person",
             name: leadership.person.name,
             jobTitle: leadership.person.title,
+            sameAs: [founder.profileUrl],
             knowsAbout: leadership.person.focusAreas.map((area) => area.title),
             worksFor: { "@id": ORGANIZATION_ID },
           },

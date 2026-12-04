@@ -16,6 +16,7 @@ import { ServiceCard } from "@/components/shared/ServiceCard";
 import { industries } from "@/lib/data/industries";
 import { articles, getArticleBySlug } from "@/lib/data/insights";
 import { services } from "@/lib/data/services";
+import { founder } from "@/lib/data/site";
 import { getRelatedInsights } from "@/lib/relatedContent";
 
 interface ArticlePageProps {
@@ -97,7 +98,9 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
       <section className="border-b border-border bg-surface py-6">
         <div className="mx-auto flex max-w-[1280px] flex-wrap items-center gap-3 px-6 text-sm text-muted">
           <Badge variant="primary">{article.category}</Badge>
-          <span>{article.author}</span>
+          <a href={founder.profileUrl} rel="author noopener noreferrer" target="_blank" className="hover:underline">
+            {article.author}
+          </a>
           <span aria-hidden>·</span>
           <time dateTime={article.publishedDate}>{formatDate(article.publishedDate)}</time>
           <span aria-hidden>·</span>

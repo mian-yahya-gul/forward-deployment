@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import { siteRegions, siteUrl } from "@/lib/data/site";
+import { founder, siteRegions, siteUrl } from "@/lib/data/site";
 
 export const SITE_NAME = "DeosAI Labs";
 
@@ -193,8 +193,13 @@ export function articleSchema(input: {
     inLanguage: "en-US",
     ...(input.section ? { articleSection: input.section } : {}),
     ...(input.wordCount ? { wordCount: input.wordCount } : {}),
-    // Articles are authored by the team collectively; there are no individual bylines.
-    author: { "@id": ORGANIZATION_ID },
+    author: {
+      "@type": "Person",
+      name: founder.name,
+      jobTitle: founder.jobTitle,
+      url: absoluteUrl("/about"),
+      sameAs: [founder.profileUrl],
+    },
     publisher: { "@id": ORGANIZATION_ID },
   };
 }
